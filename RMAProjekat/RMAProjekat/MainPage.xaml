@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RMAProjekat.MainPage"
+             BackgroundImageSource="background.png">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <Frame BackgroundColor="#00008B" CornerRadius="10" Padding="0" HasShadow="False">
+                <Grid ColumnSpacing="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Button Text="MAIN" BackgroundColor="Transparent" TextColor="Gold" FontSize="14" CornerRadius="0" Grid.Column="0"/>
+                    <Button Text="RULES" Clicked="GoToRulesPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="1"/>
+                    <Button Text="HISTORY" Clicked="GoToHistoryPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="2"/>
+                    <Button Text="LEADERBOARD" Clicked="GoToLeaderboardPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="3"/>
+                </Grid>
+            </Frame>
+
+            <Label x:Name="RoundLabel" Text="Round: 1/15 ($200)" FontSize="26" HorizontalOptions="Center" TextColor="White"/>
+
+            <Button x:Name="WalkAwayButton" Text="Walk Away" Clicked="WalkAwayClicked" BackgroundColor="DarkBlue" TextColor="White" FontSize="20" BorderColor="Silver" BorderWidth="3" CornerRadius="15"/>
+
+            <Image Source="logo.png" HorizontalOptions="Center" Margin="0,5,0,0" HeightRequest="325"/>
+
+            <Grid WidthRequest="352.5" HorizontalOptions="Center" Margin="0,10,0,15">
+                <BoxView BackgroundColor="Silver" CornerRadius="15"/>
+                <BoxView BackgroundColor="DarkBlue" CornerRadius="13" Margin="3"/>
+                <Label x:Name="QuestionLabel" Text="Question will appear here" FontSize="22" HorizontalTextAlignment="Center" VerticalTextAlignment="Center" TextColor="White" Padding="10,20,10,20"/>
+            </Grid>
+
+            <Grid RowSpacing="10" ColumnSpacing="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Button x:Name="Option1" Text="Option 1" CommandParameter="0" Clicked="OptionClicked" BackgroundColor="#00008B" TextColor="White" Grid.Row="0" Grid.Column="0" FontSize="20" LineBreakMode="WordWrap" BorderColor="Silver" BorderWidth="3" CornerRadius="15"/>
+                <Button x:Name="Option2" Text="Option 2" CommandParameter="1" Clicked="OptionClicked" BackgroundColor="#00008B" TextColor="White" Grid.Row="0" Grid.Column="1" FontSize="20" LineBreakMode="WordWrap" BorderColor="Silver" BorderWidth="3" CornerRadius="15"/>
+                <Button x:Name="Option3" Text="Option 3" CommandParameter="2" Clicked="OptionClicked" BackgroundColor="#00008B" TextColor="White" Grid.Row="1" Grid.Column="0" FontSize="20" LineBreakMode="WordWrap" BorderColor="Silver" BorderWidth="3" CornerRadius="15"/>
+                <Button x:Name="Option4" Text="Option 4" CommandParameter="3" Clicked="OptionClicked" BackgroundColor="#00008B" TextColor="White" Grid.Row="1" Grid.Column="1" FontSize="20" LineBreakMode="WordWrap" BorderColor="Silver" BorderWidth="3" CornerRadius="15"/>
+            </Grid>
+
+            <StackLayout Orientation="Horizontal" HorizontalOptions="Center" Spacing="10" Margin="-10">
+                <ImageButton x:Name="FiftyFiftyButton" Source="fifty_icon.png" Clicked="FiftyFiftyClicked" WidthRequest="80"/>
+                <ImageButton x:Name="SwitchButton" Source="switch_icon.png" Clicked="SwitchClicked" WidthRequest="80"/>
+                <ImageButton x:Name="PhoneAFriendButton" Source="phone_icon.png" Clicked="PhoneAFriendClicked" WidthRequest="80"/>
+                <ImageButton x:Name="AskTheAudienceButton" Source="audience_icon.png" Clicked="AskTheAudienceClicked" WidthRequest="80"/>
+            </StackLayout>
+
+            <Entry x:Name="PlayerNameEntry" Placeholder="Enter your name" IsVisible="False" TextColor="White" FontSize="20"/>
+            <Button x:Name="SubmitButton" Text="Submit" IsVisible="False" Clicked="SubmitButtonClicked" BackgroundColor="#efbf04" TextColor="White" FontSize="20" BorderColor="Silver" BorderWidth="2" CornerRadius="15"/>
+
+            <Button x:Name="RetryButton" Text="Retry" IsVisible="False" Clicked="RetryClicked" BackgroundColor="#D32F2F" TextColor="White" FontSize="20" BorderColor="Silver" BorderWidth="2" CornerRadius="15"/>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

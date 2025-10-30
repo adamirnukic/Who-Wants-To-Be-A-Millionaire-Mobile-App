@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RMAProjekat.RulesPage"
+             Title="RulesPage"
+             BackgroundImageSource="background.png">
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <Frame BackgroundColor="DarkBlue" CornerRadius="10" Padding="0" HasShadow="False">
+                <Grid ColumnSpacing="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Button Text="MAIN" Clicked="GoToMainPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="0"/>
+                    <Button Text="RULES" BackgroundColor="Transparent" TextColor="Gold" FontSize="14" CornerRadius="0" Grid.Column="1"/>
+                    <Button Text="HISTORY" Clicked="GoToHistoryPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="2"/>
+                    <Button Text="LEADERBOARD" Clicked="GoToLeaderboardPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="3"/>
+                </Grid>
+            </Frame>
+
+            <Label Text="Rules of the Game 'Who Wants to Be a Millionaire?'" FontAttributes="Bold" FontSize="22" TextColor="White" HorizontalOptions="Center" HorizontalTextAlignment="Center"/>
+            
+            <Label>
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="Who Wants to Be a Millionaire? " FontAttributes="Bold" TextColor="Yellow"/>
+                        <Span Text="is a quiz competition where contestants have to correctly answer a series of multiple-choice questions in order to advance to the next level / question. There are 15 questions in total and each question is worth a specific amount of money and no time limit is placed on contestants to come up with an answer. Contestants also get four Lifelines to assist them if they get stuck on a particular question." TextColor="White"/>
+                    </FormattedString>
+                </Label.FormattedText>
+            </Label>
+
+            <Label Text="The Who Wants to Be a Millionaire questions are structured according to five different Levels with each level increasing in difficulty. Each level contains three questions." TextColor="White"/>
+            <Label Text="Questions that are grouped into the same level will all be of similar difficulty. For example: Questions 1-3 make up the first Level and will contain the easiest questions. The second Level (Questions 4 – 6) will be slightly more difficult, followed by the third Level (Questions 7 – 9). The fourth Level (Questions 10-12) will consist of really difficult questions, followed by the fifth, and last, level (Questions 13 – 15) that will pose the most difficult questions of the game." TextColor="White"/>
+            <Label Text="It’s important to remember that the questions which make up each level will not necessarily relate to the same or even similar topics, but their overall level of difficulty will be the same." TextColor="White"/>
+
+            <Label Text="Safe Havens" FontAttributes="Bold" FontSize="20" TextColor="Yellow" Margin="0,0,0,-5"/>
+            <Label Text="There are three ‘safe havens’ in the question structure (Questions five, ten and fifteen). Contestants accumulate money with each correct answer, but should the they answer incorrectly before reaching a safe haven, they stand to lose a large amount of winnings. Below is a summary of the question value structure:" TextColor="White"/>
+
+            <StackLayout Spacing="5">
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 1 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $100" TextColor="Yellow"/>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 2 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $200" TextColor="Yellow"/>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 3 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $300" TextColor="Yellow"/>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 4 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $500" TextColor="Yellow"/>
+                </StackLayout>
+                <Label Text="Question 5 - $1,000 Safe Haven." FontAttributes="Bold" TextColor="White" FontSize="20"/>
+                <Label Text="If contestants get this question wrong, they leave with nothing. If this question is answered correctly, contestants are guaranteed $1,000 even if they answer incorrectly before reaching the next safe haven at Question 10." TextColor="White"/>
+
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 6 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $2,000" TextColor="Yellow"/>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 7 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $4,000" TextColor="Yellow"/>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 8 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $8,000" TextColor="Yellow"/>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 9 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $16,000" TextColor="Yellow"/>
+                </StackLayout>
+                <Label Text="Question 10 - $32,000 Safe Haven." FontAttributes="Bold" TextColor="White" FontSize="20"/>
+                <Label Text="If contestants get this question wrong, they leave with $1,000. If this question is answered correctly, contestants are guaranteed $32,000 even if they answer incorrectly before reaching Question 15." TextColor="White"/>
+
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 11 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $64,000" TextColor="Yellow"/>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 12 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $125,000" TextColor="Yellow"/>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 13 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $250,000" TextColor="Yellow"/>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Question 14 " FontAttributes="Bold" TextColor="White"/>
+                    <Label Text="- $500,000" TextColor="Yellow"/>
+                </StackLayout>
+                <Label Text="Question 15 - $1,000,000" FontAttributes="Bold" TextColor="White" FontSize="20"/>
+            </StackLayout>
+
+            <Label Text="Walk Away" FontAttributes="Bold" FontSize="20" TextColor="Yellow" Margin="0,0,0,-5"/>
+            <Label Text="Contestants are given the option to Walk Away starting after the first round. This option allows the contestant to end the game at any point, keeping the winnings from the previous question. If the contestant chooses to Walk Away, the correct answer to the current question is revealed, and the game concludes with the contestant taking home the amount from the previous round." TextColor="White"/>
+            <Label Text="This option is especially useful for contestants who are uncertain about the correct answer and wish to avoid risking their current winnings." Margin="0,-10,0,5" TextColor="White"/>
+            
+            
+            <Label Text="Lifelines" FontAttributes="Bold" FontSize="20" TextColor="Yellow" Margin="0,0,0,-5"/>
+            <Label Text="Contestants are allowed four Lifelines that they can use at any point during the game. Each Lifeline can only be used once." TextColor="White"/>
+
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Image Source="fifty_icon.png" WidthRequest="75" Grid.Column="0"/>
+                <Label Grid.Column="1" LineBreakMode="WordWrap" VerticalOptions="Center">
+                    <Label.FormattedText>
+                        <FormattedString>
+                            <Span Text="50/50" FontAttributes="Bold" TextColor="Yellow" />
+                            <Span Text=" – Removes two of the wrong answers, leaving one wrong answer and the correct one, thus giving the contestant a 50% chance of answering the question correctly or incorrectly." TextColor="White" />
+                        </FormattedString>
+                    </Label.FormattedText>
+                </Label>
+            </Grid>
+
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Image Source="switch_icon.png" WidthRequest="75" Grid.Column="0"/>
+                <Label Grid.Column="1" TextColor="White" LineBreakMode="WordWrap" VerticalOptions="Center">
+                    <Label.FormattedText>
+                        <FormattedString>
+                            <Span Text="Switch the Question" FontAttributes="Bold" TextColor="Yellow" />
+                            <Span Text=" – Replaces the current question with another one of the same monetary value. However, any lifelines used on the original question are not reinstated and the contestant cannot return to the original question." TextColor="White" />
+                        </FormattedString>
+                    </Label.FormattedText>
+                </Label>
+            </Grid>
+
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Image Source="phone_icon.png" WidthRequest="75" Grid.Column="0"/>
+                <Label Grid.Column="1" TextColor="White" LineBreakMode="WordWrap" VerticalOptions="Center">
+                    <Label.FormattedText>
+                        <FormattedString>
+                            <Span Text="Phone-a-Friend" FontAttributes="Bold" TextColor="Yellow" />
+                            <Span Text=" – Contestants are allowed to make a call to a friend or family member and ask them if they know the answer to the question." TextColor="White" />
+                        </FormattedString>
+                    </Label.FormattedText>
+                </Label>
+            </Grid>
+
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Image Source="audience_icon.png" WidthRequest="75" Grid.Column="0"/>
+                <Label Grid.Column="1" TextColor="White" LineBreakMode="WordWrap" VerticalOptions="Center">
+                    <Label.FormattedText>
+                        <FormattedString>
+                            <Span Text="Ask the Audience" FontAttributes="Bold" TextColor="Yellow" />
+                            <Span Text=" – The audience is asked the same question as the contestant and a quick poll is done to show their answers. If the answers show a clear majority for a specific answer, this Lifeline can be extremely helpful, but it’s still up to the contestant whether or not to go with the results obtained from the audience." TextColor="White" />
+                        </FormattedString>
+                    </Label.FormattedText>
+                </Label>
+            </Grid>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

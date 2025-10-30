@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RMAProjekat.HistoryPage"
+             Title="HistoryPage"
+             BackgroundImageSource="background.png">
+    
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <Frame BackgroundColor="DarkBlue" CornerRadius="10" Padding="0" HasShadow="False">
+                <Grid ColumnSpacing="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Button Text="MAIN" Clicked="GoToMainPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="0"/>
+                    <Button Text="RULES" Clicked="GoToRulesPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="1"/>
+                    <Button Text="HISTORY" BackgroundColor="Transparent" TextColor="Gold" FontSize="14" CornerRadius="0" Grid.Column="2"/>
+                    <Button Text="LEADERBOARD" Clicked="GoToLeaderboardPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="3"/>
+                </Grid>
+            </Frame>
+
+            <Label Text="The History of 'Who Wants to Be a Millionaire?'"
+                   FontSize="22" FontAttributes="Bold" TextColor="White" HorizontalTextAlignment="Center" Margin="0,20,0,10"/>
+
+            <Label Text="'Who Wants to Be a Millionaire?' originated in the United Kingdom in 1998 and quickly became a global phenomenon. Created by David Briggs, Mike Whitehill, and Steven Knight, the show was initially broadcast on ITV and hosted by Chris Tarrant. The format introduced a new era of quiz shows, combining a high-stakes money ladder with lifelines to help contestants navigate challenging questions. Contestants could win up to £1 million by correctly answering 15 progressively difficult multiple-choice questions. The UK version ran for 30 series and remains one of the most iconic adaptations of the format."
+                   TextColor="White" LineBreakMode="WordWrap" Margin="0"/>
+            <Label Text="After the original series ended, ITV decided to commemorate the 20th anniversary of the programme with a special series of episodes in 2018, produced by Stellify Media and hosted by Jeremy Clarkson. This proved a success with viewers and led to a revival of the programme, with new series being commissioned by the broadcaster and a spin-off ordered in 2022 called Fastest Finger First."
+                   TextColor="White" LineBreakMode="WordWrap" Margin="0,0,0,5"/>
+            <Label Text="The United States version premiered in 1999 on ABC, hosted by Regis Philbin. It became an instant cultural sensation, with its dramatic music, dimmed lighting, and catchphrase 'Is that your final answer?' The US version initially aired as a prime-time event and drew massive viewership. Over time, it evolved into a daytime show with various hosts, including Meredith Vieira and Jimmy Kimmel. The top prize remained $1 million, and several contestants have achieved this milestone, creating memorable moments in television history."
+                   TextColor="White" LineBreakMode="WordWrap" Margin="0,0,0,10"/>
+
+            <Label Text="The format's success inspired countless international adaptations, including popular versions in the Balkans:"
+                   TextColor="White" LineBreakMode="WordWrap" Margin="0,0,0,10"/>
+
+            <Label Text="Želite li da postanete milioner?" FontSize="22" FontAttributes="Bold" TextColor="Gold" Margin="0"/>
+            <Label Text="This is the Serbian adaptation of 'Who Wants to Be a Millionaire?', hosted by Ivan Zeljković. Contestants aim to win the top prize of 5 million Serbian dinars (previously 3 million dinars) by correctly answering 15 questions."
+       TextColor="White" LineBreakMode="WordWrap" Margin="0"/>
+            <Label Text="The biggest prize ever won on this show is 1,500,000 dinars by Slobodan Rušpić from Belgrade and Raško Rob from Pančevo and by 2,500,000 dinars by Agošton Legvari from Bačko Gradište and Saša Tomić from Požarevac."
+       TextColor="White" LineBreakMode="WordWrap" Margin="0,0,0,20"/>
+
+            <Label Text="Tko želi biti milijunaš?" FontSize="22" FontAttributes="Bold" TextColor="Gold" Margin="0"/>
+            <Label Text="The Croatian adaptation, hosted by Tarik Filipović, has also achieved significant popularity. Contestants initially competed for a top prize of 1 million Croatian kuna, which changed to €150,000 after Croatia adopted the euro in 2023."
+TextColor="White" LineBreakMode="WordWrap" Margin="0"/>
+            <Label Text="15 contestants have reached the million HRK question as of September 27, 2019. However, only one contestant, Mira Bićanić, won the top prize on June 14, 2003. She used her 'Ask the Audience' lifeline on the final question and then decided to give the final answer, which was correct."
+TextColor="White" LineBreakMode="WordWrap" Margin="0,0,0,10"/>
+
+
+                <Label Text="Million Dollar Winners" FontSize="22" FontAttributes="Bold" TextColor="Gold" Margin="0" />
+
+                <Label Text="UK Winners" FontSize="20" FontAttributes="Bold" TextColor="Gold" Margin="0,0,0,10"/>
+            <Frame HasShadow="False" Padding="0" BackgroundColor="#80000000">
+                <Grid Margin="10,10,10,20" ColumnDefinitions="*,3*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto">
+                    <Label Text="2000" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="0" Margin="0,0,10,0"/>
+                    <Label Text="Judith Keppel became the first UK contestant to win £1,000,000." TextColor="White" Grid.Column="1" Grid.Row="0"/>
+
+                    <Label Text="2001" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="1" Margin="0,15,10,0"/>
+                    <Label Text="David Edwards and Robert Brydges joined the millionaire club." TextColor="White" Margin="0,15,0,0" Grid.Column="1" Grid.Row="1" />
+
+                    <Label Text="2004" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="2" Margin="0,15,10,0"/>
+                    <Label Text="Pat Gibson, an Irish quiz champion, became a millionaire." TextColor="White" Margin="0,15,0,0" Grid.Column="1" Grid.Row="2" />
+
+                    <Label Text="2006" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="3" Margin="0,15,10,0"/>
+                    <Label Text="Ingram Wilcox won £1,000,000 and became the last winner during Chris Tarrant’s era." TextColor="White" Margin="0,15,0,0" Grid.Column="1" Grid.Row="3" />
+
+                    <Label Text="2020" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="4" Margin="0,15,10,0"/>
+                    <Label Text="Donald Fear became the show's first winner during Clarkson's tenure as host, and sixth winner overall. He's also the first top-prize winner with lifelines to spare, using only the '50:50'." TextColor="White" Margin="0,15,0,0" Grid.Column="1" Grid.Row="4" />
+
+                    <BoxView HeightRequest="1" BackgroundColor="White" Grid.Row="0" Grid.ColumnSpan="2" VerticalOptions="End" Margin="0,50,0,0"/>
+                    <BoxView HeightRequest="1" BackgroundColor="White" Grid.Row="1" Grid.ColumnSpan="2" VerticalOptions="End" Margin="0,70,0,0"/>
+                    <BoxView HeightRequest="1" BackgroundColor="White" Grid.Row="2" Grid.ColumnSpan="2" VerticalOptions="End" Margin="0,70,0,0"/>
+                    <BoxView HeightRequest="1" BackgroundColor="White" Grid.Row="3" Grid.ColumnSpan="2" VerticalOptions="End" Margin="0,90,0,0"/>
+                </Grid>
+            </Frame>
+
+            <Label Text="US Winners" FontSize="20" FontAttributes="Bold" TextColor="Gold" Margin="0,10" />
+            <Frame HasShadow="False" Padding="0" BackgroundColor="#80000000">
+                <Grid Margin="10,10,10,20" ColumnDefinitions="*,3*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto">
+                    <Label Text="1999" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="0" Margin="0,0,10,0"/>
+                    <Label Text="John Carpenter became the first top prize winner in the history of the franchise. Carpenter famously did not use a lifeline until the final question, using his 'Phone a Friend' to call his father, not for help, but to tell him he was about to become a millionaire." TextColor="White" Grid.Column="1" Grid.Row="0" />
+
+                    <Label Text="2000" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="1" Margin="0,15,10,0"/>
+                    <Label Text="Dan Blonsky, Joe Trela, Bob House, Kim Hunt, and David Goodman all became millionaires." TextColor="White" Margin="0,15,0,0" Grid.Column="1" Grid.Row="1" />
+
+                    <Label Text="2001" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="2" Margin="0,15,10,0"/>
+                    <Label Text="Kevin Olmstead won a record-breaking $2,180,000, because the jackpot was set to increase by $10,000 each episode, making him the biggest winner in television history at the time.followed by Bernie Cullen and Ed Toutant." TextColor="White" Margin="0,15,0,0" Grid.Column="1" Grid.Row="2" />
+                    <Label Text="Followed by Bernie Cullen and Ed Toutant. Toutant originally appeared on January 31, 2001, when the jackpot was at $1,860,000 when he was ruled out after answering his $16,000 question wrong, leaving him with $1,000. However, it was determined that there was an error in the question, so he was invited back and began with a new $16,000 question. Toutant went on to win the jackpot as it was at the time of his first appearance." Margin="0,7,0,0" TextColor="White" Grid.Column="1" Grid.Row="3" />
+
+                    <Label Text="2003" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="4" Margin="0,15,10,0"/>
+                    <Label Text="Kevin Smith and Nancy Christy, the only female US winner, won $1,000,000." TextColor="White" Margin="0,15,0,0" Grid.Column="1" Grid.Row="4" />
+
+                    <Label Text="2020" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="5" Margin="0,15,10,0"/>
+                    <Label Text="David Chang became the first contestant to win $1 million by correctly answering all questions in 17 years. Chang is also the first top prize winner on the primetime revival and the first celebrity in the history of Millionaire to win the top prize, winning $1,000,000 for his charity." TextColor="White" Margin="0,15,0,0" Grid.Column="1" Grid.Row="5" />
+
+                    <Label Text="2024" TextColor="Gold" FontAttributes="Bold" Grid.Column="0" Grid.Row="6" Margin="0,15,10,0"/>
+                    <Label Text="Ike and Alan Barinholtz became the first duo to win $1,000,000 for charity." TextColor="White" Margin="0,15,0,0" Grid.Column="1" Grid.Row="6" />
+
+                    <BoxView HeightRequest="1" BackgroundColor="White" Grid.Row="0" Grid.ColumnSpan="2" VerticalOptions="End" Margin="0,150,0,0"/>
+                    <BoxView HeightRequest="1" BackgroundColor="White" Grid.Row="1" Grid.ColumnSpan="2" VerticalOptions="End" Margin="0,90,0,0"/>
+                    <BoxView HeightRequest="1" BackgroundColor="White" Grid.Row="3" Grid.ColumnSpan="2" VerticalOptions="End" Margin="0,270,0,0"/>
+                    <BoxView HeightRequest="1" BackgroundColor="White" Grid.Row="4" Grid.ColumnSpan="2" VerticalOptions="End" Margin="0,90,0,0"/>
+                    <BoxView HeightRequest="1" BackgroundColor="White" Grid.Row="5" Grid.ColumnSpan="2" VerticalOptions="End" Margin="0,190,0,0"/>
+
+                </Grid>
+            </Frame>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

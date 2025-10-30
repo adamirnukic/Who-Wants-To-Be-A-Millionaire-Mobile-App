@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RMAProjekat.LeaderboardPage"
+             Title="LeaderboardPage"
+             BackgroundImageSource="background.png">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <Frame BackgroundColor="DarkBlue" CornerRadius="10" Padding="0" HasShadow="False">
+                <Grid ColumnSpacing="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Button Text="MAIN" Clicked="GoToMainPage"  BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="0"/>
+                    <Button Text="RULES" Clicked="GoToRulesPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="1"/>
+                    <Button Text="HISTORY" Clicked="GoToHistoryPage" BackgroundColor="Transparent" TextColor="White" FontSize="14" CornerRadius="0" Grid.Column="2"/>
+                    <Button Text="LEADERBOARD" BackgroundColor="Transparent" TextColor="Gold" FontSize="14" CornerRadius="0" Grid.Column="3"/>
+                </Grid>
+            </Frame>
+            <Label Padding="5" Text="Leaderboard" FontSize="30" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center" HorizontalTextAlignment="Center"/>
+            <CollectionView x:Name="LeaderboardListView" ItemsLayout="VerticalList">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame BackgroundColor="DarkBlue" BorderColor="Gold" CornerRadius="10" Padding="10" Margin="5" HasShadow="True">
+                            <VerticalStackLayout>
+                                <Label Text="{Binding Name}" FontSize="18" FontAttributes="Bold" TextColor="Gold" />
+                                <Label Text="{Binding Round, StringFormat='Round: {0}'}" FontSize="14" TextColor="White" />
+                                <Label Text="{Binding Prize, StringFormat='Prize: ${0}'}" FontSize="14" TextColor="White" />
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <!--
+            <CollectionView x:Name="LeaderboardListView" ItemsLayout="VerticalList">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Padding="10" Margin="5" BorderColor="Gold" CornerRadius="10" BackgroundColor="#1E1E1E">
+                            <StackLayout Orientation="Horizontal" HorizontalOptions="FillAndExpand">
+                                <Label Text="{Binding Name}" FontAttributes="Bold" TextColor="White" FontSize="18" VerticalOptions="Center" HorizontalOptions="StartAndExpand"/>
+                                <Label Text="{Binding Prize, StringFormat='${0}'}" FontAttributes="Bold" TextColor="Gold" FontSize="18" VerticalOptions="Center" HorizontalOptions="End"/>
+                            </StackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+            -->
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
